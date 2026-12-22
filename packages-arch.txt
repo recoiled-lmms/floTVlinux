@@ -1,0 +1,14 @@
+python
+chromium
+waybar
+gnome-software
+flatpak
+mpv
+networkmanager
+bluez
+bluez-utils
+librsvg
+xdg-utils
+python-gobject
+libayatana-appindicator
+ttf-dejavu

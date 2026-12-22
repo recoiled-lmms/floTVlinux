@@ -1,0 +1,11 @@
+glcontext-3.3.0.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+glcontext-3.3.0.dist-info/METADATA,sha256=XNe_MmQznaP5mcab6pCk3qT8PnwPI2igcLtnHqx7cF8,6413
+glcontext-3.3.0.dist-info/RECORD,,
+glcontext-3.3.0.dist-info/WHEEL,sha256=smAfYAdc4xihz0sI8rUsw5fnCPd2yjYFBM0up6OiEDE,101
+glcontext-3.3.0.dist-info/licenses/LICENSE,sha256=4Wv1PYcf1YDkPIAKrNjhCqeklQVwGs7sH3CK6qyX36c,1099
+glcontext-3.3.0.dist-info/top_level.txt,sha256=IosXQkJ9R4RvrG2uHZJtIQAHYoKmvTeBTb-zdwzFLDE,10
+glcontext/__init__.py,sha256=KcHacQguf7Q3OkgYALfLNP11_fc1PVCM60RT0OHAyLM,4368
+glcontext/__pycache__/__init__.cpython-312.pyc,,
+glcontext/__pycache__/empty.cpython-312.pyc,,
+glcontext/empty.py,sha256=QoORP5osLGtwU7PABUMQ5WfB4k0pvOHS8I76ujGm4ac,301
+glcontext/wgl.cp312-win_amd64.pyd,sha256=Dq_jvyCOWS4BNJvWD6DCVY8QLlqe_DJ6SmxvEpifB5s,14848
